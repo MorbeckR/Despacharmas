@@ -1,0 +1,33 @@
+{
+  "login_page": {
+    "username": {
+      "by": "id",
+      "value": "usuario"
+    },
+    "password": {
+      "by": "id",
+      "value": "senha"
+    }
+  },
+  "post_login": {
+    "clicks_sequence": [
+      {
+        "by": "xpath",
+        "value": "//button[@id='submit']"
+      }
+    ],
+    "texts_to_capture": [
+      {
+        "by": "css",
+        "value": ".resultado"
+      }
+    ],
+    "logout_sequence": [
+      {
+        "by": "id",
+        "value": "logout_btn"
+      }
+    ]
+  }
+}
+
